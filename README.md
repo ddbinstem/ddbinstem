@@ -1,5 +1,6 @@
-## Hi there 👋
-
+## `Hey, I'm Dhyana.`
+### `I'm a Telecommunications Engineering student.`
+### ` Welcome to my Github profile ig lol.`
 <!--
 **ddbinstem/ddbinstem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
